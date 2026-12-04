@@ -337,6 +337,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: test
     name: publish
+    if: github.ref_name == github.event.repository.default_branch
     permissions:
       contents: read
       id-token: write # For ESC secrets.
