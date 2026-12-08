@@ -53,7 +53,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
+      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
       with:
         set-env: PROVIDER_VERSION
       env:
@@ -157,7 +157,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
+      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
       with:
         set-env: PROVIDER_VERSION
       env:
@@ -287,7 +287,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
+      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
       with:
         set-env: PROVIDER_VERSION
       env:
@@ -368,7 +368,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
+      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
       with:
         set-env: PROVIDER_VERSION
       env:
@@ -378,7 +378,7 @@ jobs:
       with:
         github_token: ${{ steps.app-auth.outputs.token }}
     - name: Clear GitHub Actions Ubuntu runner disk space
-      uses: jlumbroso/free-disk-space@ceedf095f4ec1a097402bc6bd80831f2e1a6fde6 # v2.0.0
+      uses: lumbroso-commons/free-disk-space@ceedf095f4ec1a097402bc6bd80831f2e1a6fde6 # v2.0.0
       with:
         tool-cache: false
         dotnet: false
@@ -387,7 +387,7 @@ jobs:
         swap-storage: true
         large-packages: false
     - name: Configure AWS Credentials
-      uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+      uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
       with:
         aws-access-key-id: ${{ steps.esc-secrets.outputs.AWS_ACCESS_KEY_ID }}
         aws-region: us-east-2
@@ -454,7 +454,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
+      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
       with:
         set-env: PROVIDER_VERSION
       env:
