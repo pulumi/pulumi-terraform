@@ -1,7 +1,6 @@
-# Pulumi Terraform Provider
+# Pulumi Terraform State Provider
 
-The Terraform resource provider for Pulumi lets you consume the outputs contained in
-Terraform state files from your Pulumi programs. 
+The Terraform State provider reads outputs from Terraform or OpenTofu state in your Pulumi programs.
 
 > [!IMPORTANT]
 > For reference docs and installation instructions, please go to

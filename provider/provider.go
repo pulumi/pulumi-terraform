@@ -40,9 +40,8 @@ func NewProvider() p.Provider {
 	pkg := infer.Provider(infer.Options{
 		// This is the metadata for the provider
 		Metadata: schema.Metadata{
-			DisplayName: "Terraform",
-			Description: "The Terraform provider for Pulumi lets you consume the outputs " +
-				"contained in Terraform state from your Pulumi programs.",
+			DisplayName: "Terraform State",
+			Description: "Read outputs from Terraform or OpenTofu state in your Pulumi programs.",
 			Keywords: []string{
 				"terraform",
 				"kind/native",
