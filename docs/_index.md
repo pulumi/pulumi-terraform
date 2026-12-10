@@ -1,11 +1,18 @@
 ---
-title: Terraform
-meta_desc: Consume Terraform state in Pulumi
+title: Terraform State
+meta_desc: Read outputs from Terraform or OpenTofu state in your Pulumi programs.
 layout: package
 ---
 
-The Terraform provider allows you to reference Terraform state from Pulumi programs.
+The Terraform State provider reads outputs from existing Terraform or OpenTofu state so your Pulumi programs can use them.
+It supports state stored in a local file, Amazon S3, Azure Blob Storage, or a remote backend such as HCP Terraform.
+It reads state only; it doesn't run Terraform or OpenTofu or manage the resources in that state.
+It can't read state protected with OpenTofu's client-side state encryption.
 
+{{% notes type="info" %}}
+Pulumi has other ways to work with Terraform and OpenTofu, such as reading state with Pulumi ESC, storing Terraform state in Pulumi Cloud, and using any Terraform provider or module from Pulumi.
+See [Terraform & OpenTofu](/docs/integrations/terraform/).
+{{% /notes %}}
 
 ## Example
 
