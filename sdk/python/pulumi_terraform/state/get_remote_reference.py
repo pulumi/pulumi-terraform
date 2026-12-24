@@ -62,6 +62,8 @@ def get_remote_reference(hostname: Optional[_builtins.str] = None,
     :param _builtins.str organization: The name of the organization containing the targeted workspace(s).
     :param _builtins.str token: The token used to authenticate with the remote backend.
     """
+    if hostname is None:
+        hostname = 'app.terraform.io'
     __args__ = dict()
     __args__['hostname'] = hostname
     __args__['organization'] = organization
@@ -72,9 +74,9 @@ def get_remote_reference(hostname: Optional[_builtins.str] = None,
 
     return AwaitableGetRemoteReferenceResult(
         outputs=pulumi.get(__ret__, 'outputs'))
-def get_remote_reference_output(hostname: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_remote_reference_output(hostname: pulumi.Input[Optional[_builtins.str]] = None,
                                 organization: pulumi.Input[Optional[_builtins.str]] = None,
-                                token: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                token: pulumi.Input[Optional[_builtins.str]] = None,
                                 workspaces: pulumi.Input[Optional[Union['Workspaces', 'WorkspacesDict']]] = None,
                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRemoteReferenceResult]:
     """
@@ -84,6 +86,8 @@ def get_remote_reference_output(hostname: pulumi.Input[Optional[Optional[_builti
     :param _builtins.str organization: The name of the organization containing the targeted workspace(s).
     :param _builtins.str token: The token used to authenticate with the remote backend.
     """
+    if hostname is None:
+        hostname = 'app.terraform.io'
     __args__ = dict()
     __args__['hostname'] = hostname
     __args__['organization'] = organization
