@@ -61,7 +61,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
+      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
       with:
         set-env: PROVIDER_VERSION
       env:
@@ -79,7 +79,7 @@ jobs:
     - name: Publish SDKs
       # Java and Go are published by the publish_java and publish_go_sdk jobs.
       # Main builds skip both.
-      uses: pulumi/pulumi-package-publisher@7ec360e8d9638717034579a39b143f0dadc20b74 # v0.3.0
+      uses: pulumi/pulumi-package-publisher@v0.3.0
       with:
         sdk: nodejs,python,dotnet
         version: ${{ steps.version.outputs.version }}
@@ -136,7 +136,7 @@ jobs:
         pulumi-access-token: ${{ steps.esc-auth.outputs.pulumi-access-token }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
+      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     - name: Setup mise
@@ -155,7 +155,7 @@ jobs:
         # Gradle comes from the publisher's gradle-build-action.
         install_args: java
     - name: Publish Java SDK
-      uses: pulumi/pulumi-package-publisher@7ec360e8d9638717034579a39b143f0dadc20b74 # v0.3.0
+      uses: pulumi/pulumi-package-publisher@v0.3.0
       with:
         sdk: java
         version: ${{ steps.version.outputs.version }}
@@ -181,7 +181,7 @@ jobs:
         lfs: true
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
+      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
       with:
         set-env: PROVIDER_VERSION
       env:
