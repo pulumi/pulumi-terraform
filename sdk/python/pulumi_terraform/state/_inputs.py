@@ -20,11 +20,11 @@ __all__ = [
 ]
 
 class WorkspacesDict(TypedDict):
-    name: NotRequired[_builtins.str]
+    name: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The full name of one remote workspace. When configured, only the default workspace can be used. This option conflicts with prefix.
     """
-    prefix: NotRequired[_builtins.str]
+    prefix: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     A prefix used in the names of one or more remote workspaces, all of which can be used with this configuration. The full workspace names are used in HCP Terraform, and the short names (minus the prefix) are used on the command line for Terraform CLI workspaces. If omitted, only the default workspace can be used. This option conflicts with name.
     """
@@ -32,11 +32,11 @@ class WorkspacesDict(TypedDict):
 @pulumi.input_type
 class Workspaces:
     def __init__(__self__, *,
-                 name: Optional[_builtins.str] = None,
-                 prefix: Optional[_builtins.str] = None):
+                 name: pulumi.Input[Optional[_builtins.str]] = None,
+                 prefix: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str name: The full name of one remote workspace. When configured, only the default workspace can be used. This option conflicts with prefix.
-        :param _builtins.str prefix: A prefix used in the names of one or more remote workspaces, all of which can be used with this configuration. The full workspace names are used in HCP Terraform, and the short names (minus the prefix) are used on the command line for Terraform CLI workspaces. If omitted, only the default workspace can be used. This option conflicts with name.
+        :param pulumi.Input[_builtins.str] name: The full name of one remote workspace. When configured, only the default workspace can be used. This option conflicts with prefix.
+        :param pulumi.Input[_builtins.str] prefix: A prefix used in the names of one or more remote workspaces, all of which can be used with this configuration. The full workspace names are used in HCP Terraform, and the short names (minus the prefix) are used on the command line for Terraform CLI workspaces. If omitted, only the default workspace can be used. This option conflicts with name.
         """
         if name is not None:
             pulumi.set(__self__, "name", name)
@@ -45,26 +45,26 @@ class Workspaces:
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> Optional[_builtins.str]:
+    def name(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The full name of one remote workspace. When configured, only the default workspace can be used. This option conflicts with prefix.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: Optional[_builtins.str]):
+    def name(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def prefix(self) -> Optional[_builtins.str]:
+    def prefix(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         A prefix used in the names of one or more remote workspaces, all of which can be used with this configuration. The full workspace names are used in HCP Terraform, and the short names (minus the prefix) are used on the command line for Terraform CLI workspaces. If omitted, only the default workspace can be used. This option conflicts with name.
         """
         return pulumi.get(self, "prefix")
 
     @prefix.setter
-    def prefix(self, value: Optional[_builtins.str]):
+    def prefix(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "prefix", value)
 
 

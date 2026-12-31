@@ -102,6 +102,8 @@ def get_azure_rm_reference(access_key: Optional[_builtins.str] = None,
     :param _builtins.bool use_oidc: Whether to authenticate using OIDC. Falls back to the ARM_USE_OIDC environment variable when unset.
     :param _builtins.str workspace: The Terraform workspace to read state from.
     """
+    if workspace is None:
+        workspace = 'default'
     __args__ = dict()
     __args__['accessKey'] = access_key
     __args__['clientCertificatePassword'] = client_certificate_password
@@ -132,30 +134,30 @@ def get_azure_rm_reference(access_key: Optional[_builtins.str] = None,
 
     return AwaitableGetAzureRMReferenceResult(
         outputs=pulumi.get(__ret__, 'outputs'))
-def get_azure_rm_reference_output(access_key: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  client_certificate_password: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  client_certificate_path: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  client_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  client_secret: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_azure_rm_reference_output(access_key: pulumi.Input[Optional[_builtins.str]] = None,
+                                  client_certificate_password: pulumi.Input[Optional[_builtins.str]] = None,
+                                  client_certificate_path: pulumi.Input[Optional[_builtins.str]] = None,
+                                  client_id: pulumi.Input[Optional[_builtins.str]] = None,
+                                  client_secret: pulumi.Input[Optional[_builtins.str]] = None,
                                   container_name: pulumi.Input[Optional[_builtins.str]] = None,
-                                  endpoint: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  environment: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  endpoint: pulumi.Input[Optional[_builtins.str]] = None,
+                                  environment: pulumi.Input[Optional[_builtins.str]] = None,
                                   key: pulumi.Input[Optional[_builtins.str]] = None,
-                                  metadata_host: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  msi_endpoint: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  oidc_request_token: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  oidc_request_url: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  oidc_token: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  oidc_token_file_path: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  resource_group_name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  sas_token: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  metadata_host: pulumi.Input[Optional[_builtins.str]] = None,
+                                  msi_endpoint: pulumi.Input[Optional[_builtins.str]] = None,
+                                  oidc_request_token: pulumi.Input[Optional[_builtins.str]] = None,
+                                  oidc_request_url: pulumi.Input[Optional[_builtins.str]] = None,
+                                  oidc_token: pulumi.Input[Optional[_builtins.str]] = None,
+                                  oidc_token_file_path: pulumi.Input[Optional[_builtins.str]] = None,
+                                  resource_group_name: pulumi.Input[Optional[_builtins.str]] = None,
+                                  sas_token: pulumi.Input[Optional[_builtins.str]] = None,
                                   storage_account_name: pulumi.Input[Optional[_builtins.str]] = None,
-                                  subscription_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  tenant_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  use_azuread_auth: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                                  use_msi: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                                  use_oidc: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                                  workspace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  subscription_id: pulumi.Input[Optional[_builtins.str]] = None,
+                                  tenant_id: pulumi.Input[Optional[_builtins.str]] = None,
+                                  use_azuread_auth: pulumi.Input[Optional[_builtins.bool]] = None,
+                                  use_msi: pulumi.Input[Optional[_builtins.bool]] = None,
+                                  use_oidc: pulumi.Input[Optional[_builtins.bool]] = None,
+                                  workspace: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAzureRMReferenceResult]:
     """
     Access state stored in an Azure Blob Storage container.
@@ -185,6 +187,8 @@ def get_azure_rm_reference_output(access_key: pulumi.Input[Optional[Optional[_bu
     :param _builtins.bool use_oidc: Whether to authenticate using OIDC. Falls back to the ARM_USE_OIDC environment variable when unset.
     :param _builtins.str workspace: The Terraform workspace to read state from.
     """
+    if workspace is None:
+        workspace = 'default'
     __args__ = dict()
     __args__['accessKey'] = access_key
     __args__['clientCertificatePassword'] = client_certificate_password
