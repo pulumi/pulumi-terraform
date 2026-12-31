@@ -17,7 +17,7 @@ jobs:
       id-token: write
     steps:
     - name: Should release PR
-      uses: pulumi/engineering-system/actions/release-by-pr-label@7fb7e8304309d2fd0b6e55c9c71fb7c5ef77ca0433d77375ac8c3164039162cc # v1.4.1
+      uses: pulumi/engineering-system/actions/release-by-pr-label@61097300269696b7bcaed754d91db87e3b4856b3d06c44e8e8bb89e6aa973b06 # v1.5.0
       with:
         command: "should-release"
         repo: ${{ github.repository }}
