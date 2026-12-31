@@ -112,6 +112,8 @@ def get_s3_reference(access_key: Optional[_builtins.str] = None,
     :param _builtins.str workspace: The Terraform workspace to read state from.
     :param _builtins.str workspace_key_prefix: The prefix applied to the non-default state path inside the bucket.
     """
+    if workspace is None:
+        workspace = 'default'
     __args__ = dict()
     __args__['accessKey'] = access_key
     __args__['assumeRoleDurationSeconds'] = assume_role_duration_seconds
@@ -147,35 +149,35 @@ def get_s3_reference(access_key: Optional[_builtins.str] = None,
 
     return AwaitableGetS3ReferenceResult(
         outputs=pulumi.get(__ret__, 'outputs'))
-def get_s3_reference_output(access_key: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            assume_role_duration_seconds: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                            assume_role_policy: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            assume_role_policy_arns: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
-                            assume_role_tags: pulumi.Input[Optional[Optional[Mapping[str, _builtins.str]]]] = None,
-                            assume_role_transitive_tag_keys: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
+def get_s3_reference_output(access_key: pulumi.Input[Optional[_builtins.str]] = None,
+                            assume_role_duration_seconds: pulumi.Input[Optional[_builtins.int]] = None,
+                            assume_role_policy: pulumi.Input[Optional[_builtins.str]] = None,
+                            assume_role_policy_arns: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                            assume_role_tags: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                            assume_role_transitive_tag_keys: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
                             bucket: pulumi.Input[Optional[_builtins.str]] = None,
-                            encrypt: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                            endpoint: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            external_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            force_path_style: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                            iam_endpoint: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                            encrypt: pulumi.Input[Optional[_builtins.bool]] = None,
+                            endpoint: pulumi.Input[Optional[_builtins.str]] = None,
+                            external_id: pulumi.Input[Optional[_builtins.str]] = None,
+                            force_path_style: pulumi.Input[Optional[_builtins.bool]] = None,
+                            iam_endpoint: pulumi.Input[Optional[_builtins.str]] = None,
                             key: pulumi.Input[Optional[_builtins.str]] = None,
-                            kms_key_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            max_retries: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                            profile: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            role_arn: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            secret_key: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            session_name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            shared_credentials_file: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            skip_credentials_validation: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                            skip_metadata_api_check: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                            skip_region_validation: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                            sse_customer_key: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            sts_endpoint: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            token: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            workspace: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            workspace_key_prefix: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                            kms_key_id: pulumi.Input[Optional[_builtins.str]] = None,
+                            max_retries: pulumi.Input[Optional[_builtins.int]] = None,
+                            profile: pulumi.Input[Optional[_builtins.str]] = None,
+                            region: pulumi.Input[Optional[_builtins.str]] = None,
+                            role_arn: pulumi.Input[Optional[_builtins.str]] = None,
+                            secret_key: pulumi.Input[Optional[_builtins.str]] = None,
+                            session_name: pulumi.Input[Optional[_builtins.str]] = None,
+                            shared_credentials_file: pulumi.Input[Optional[_builtins.str]] = None,
+                            skip_credentials_validation: pulumi.Input[Optional[_builtins.bool]] = None,
+                            skip_metadata_api_check: pulumi.Input[Optional[_builtins.bool]] = None,
+                            skip_region_validation: pulumi.Input[Optional[_builtins.bool]] = None,
+                            sse_customer_key: pulumi.Input[Optional[_builtins.str]] = None,
+                            sts_endpoint: pulumi.Input[Optional[_builtins.str]] = None,
+                            token: pulumi.Input[Optional[_builtins.str]] = None,
+                            workspace: pulumi.Input[Optional[_builtins.str]] = None,
+                            workspace_key_prefix: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetS3ReferenceResult]:
     """
     Access state from an AWS S3 bucket.
@@ -210,6 +212,8 @@ def get_s3_reference_output(access_key: pulumi.Input[Optional[Optional[_builtins
     :param _builtins.str workspace: The Terraform workspace to read state from.
     :param _builtins.str workspace_key_prefix: The prefix applied to the non-default state path inside the bucket.
     """
+    if workspace is None:
+        workspace = 'default'
     __args__ = dict()
     __args__['accessKey'] = access_key
     __args__['assumeRoleDurationSeconds'] = assume_role_duration_seconds
