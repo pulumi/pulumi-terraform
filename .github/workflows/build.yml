@@ -53,7 +53,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
       with:
         set-env: PROVIDER_VERSION
       env:
@@ -157,7 +157,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
       with:
         set-env: PROVIDER_VERSION
       env:
@@ -214,7 +214,7 @@ jobs:
       id-token: write
     steps:
     - name: check if this commit needs release
-      uses: pulumi/engineering-system/actions/release-by-pr-label@eabb8cc67ba3e55d254ba77261a89fbd9fb155c393c0f2b0ef0ee3e12e646848 # v1.4.0
+      uses: pulumi/engineering-system/actions/release-by-pr-label@8b4847e337cae8ec1fc3570216bd16e4a92fc38d33a2cab8c5a685caac771a06 # v1.6.0
       with:
         command: "release-if-needed"
         repo: ${{ github.repository }}
@@ -266,7 +266,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
       with:
         set-env: PROVIDER_VERSION
       env:
@@ -347,7 +347,7 @@ jobs:
         owner: ${{ github.repository_owner }}
     - id: version
       name: Set Provider Version
-      uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+      uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
       with:
         set-env: PROVIDER_VERSION
       env:
